@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Resume</title>
+
+    <style >
+        hr {
+            margin: 20px 0;
+        }
+    </style>
+
+    <link rel="stylesheet" href="/css/style.css">
+
+</head>
+
+<body>
+
+<div class="resume">
+
+    <p class="name" th:text="${user.fullName}"></p>
+
+    <p><b>Email:</b> <span th:text="${user.email}"></span></p>
+
+    <p><b>Phone:</b> <span th:text="${user.phone}"></span></p>
+
+    <p><b>Address:</b> <span th:text="${user.address}"></span></p>
+
+    <hr>
+
+    <h2>Education</h2>
+
+    <p><b>Degree:</b>
+        <span th:text="${education.degree}"></span>
+    </p>
+
+    <p><b>College:</b>
+        <span th:text="${education.college}"></span>
+    </p>
+
+    <p><b>CGPA:</b>
+        <span th:text="${education.cgpa}"></span>
+    </p>
+
+    <p><b>Year:</b>
+        <span th:text="${education.year}"></span>
+    </p>
+
+    <hr>
+
+    <h2>Skills</h2>
+
+    <p th:text="${skills.skillName}"></p>
+
+    <hr>
+
+    <h2>Projects</h2>
+
+    <p><b>Project Name:</b>
+        <span th:text="${project.projectName}"></span>
+    </p>
+
+    <p><b>Description:</b></p>
+
+    <p th:text="${project.description}"></p>
+
+</div>
+
+</body>
+</html>
